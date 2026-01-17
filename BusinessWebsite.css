@@ -1,0 +1,119 @@
+   body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            background: #0a2540;
+            color: white;
+            padding: 14px 20px;
+            display: flex;
+            align-items: center;
+            position: sticky;
+            top: 0;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .menu {
+            list-style: none;
+            display: flex;
+            margin-left: auto;
+        }
+
+        .menu li {
+            position: relative;
+        }
+
+        .menu a {
+            color: white;
+            padding: 10px 15px;
+            text-decoration: none;
+        }
+
+        .menu a:hover {
+            background: #163b66;
+        }
+
+        /* Dropdown */
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background: #163b66;
+            top: 100%;
+            left: 0;
+            min-width: 180px;
+        }
+
+        /* Hero */
+        .hero {
+            text-align: center;
+            padding: 100px 20px;
+            background: linear-gradient(to right, #1e3c72, #2a5298);
+            color: white;
+        }
+
+        .hero button {
+            padding: 12px 24px;
+            border: none;
+            background: orange;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        /* Sections */
+        section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        /* Cards */
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .card {
+            padding: 30px;
+            background: #f2f2f2;
+            width: 200px;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            background: #0a2540;
+            color: white;
+            text-align: center;
+            padding: 15px;
+        }
+
+        /* Mobile */
+        .menu-toggle {
+            display: none;
+            font-size: 24px;
+            cursor: pointer;
+            margin-left: auto;
+        }
+
+        @media (max-width: 768px) {
+            .menu {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                background: #0a2540;
+            }
+
+            .cards {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .menu-toggle {
+                display: block;
+            }
+        }
